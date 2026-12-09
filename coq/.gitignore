@@ -1,0 +1,22 @@
+# Coq build artifacts
+*.vo
+*.vos
+*.vok
+*.glob
+# OCaml build artifacts
+*.cmx
+*.cmi
+*.o
+# Extracted build outputs (sources under extracted/ are kept)
+extracted/*.cmx
+extracted/*.cmi
+extracted/*.o
+# Linked binaries
+/test_batches
+/benchmark
+# Debug/scratch artifacts from proof development
+._*
+_*
+.lia.cache
+.nia.cache
+*.aux
